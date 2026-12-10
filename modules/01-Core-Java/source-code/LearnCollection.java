@@ -53,7 +53,7 @@ public class LearnCollection{
         Iterator<Integer> values = arr.iterator();
 
         while (values.hasNext()) {
-            System.out.println(values.next());  
+            System.out.println(values.next());
         }
 
         // Map
