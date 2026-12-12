@@ -149,7 +149,7 @@ public class StudentDAO {
                     System.out.printf("%-10s %-20s %-10s%n",
                             "ID", "NAME", "AGE");
 
-                    System.out.println("----------------------------------------");
+                    System.out.println("-----------------------------------------");
                     System.out.printf("%-10d %-20s %-10d%n",
                             rs.getInt("id"),
                             rs.getString("name"),
